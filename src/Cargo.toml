@@ -1,0 +1,16 @@
+[package]
+name = "ai-workflow-orchestrator"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[[bin]]
+name = "ai-workflow-orchestrator"
+path = "main.rs"
+
+[dependencies]
+ai-workflow-core = { path = "../core" }
+tokio.workspace = true
+anyhow.workspace = true
+tracing.workspace = true
